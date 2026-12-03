@@ -1,0 +1,49 @@
+{
+  "best_model_name": "RandomForest",
+  "best_f1_score": 1.0,
+  "all_metrics": {
+    "LogisticRegression": {
+      "accuracy": 0.9966,
+      "precision": 0.9965,
+      "recall": 0.9931,
+      "f1_score": 0.9948,
+      "roc_auc": 0.9996
+    },
+    "RandomForest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0
+    },
+    "XGBoost": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0
+    }
+  },
+  "feature_names": [
+    "recency_days",
+    "frequency_orders",
+    "monetary_value",
+    "avg_order_value",
+    "total_items_bought",
+    "cancellation_count",
+    "tenure_months",
+    "age",
+    "support_tickets",
+    "gender_Unknown",
+    "city_Unknown",
+    "subscription_type_Unknown",
+    "rfm_segment_About To Sleep",
+    "rfm_segment_At Risk",
+    "rfm_segment_Champions",
+    "rfm_segment_Hibernating",
+    "rfm_segment_Lost Customers",
+    "rfm_segment_Loyal Customers",
+    "rfm_segment_Potential Loyalists"
+  ],
+  "trained_at": "2026-10-06 14:53:07"
+}
